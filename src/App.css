@@ -1,0 +1,117 @@
+.btn-default,
+.btn-basic,
+.btn-danger {
+  border-radius: 100px;
+}
+
+.btn-default {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+}
+
+.btn-basic {
+  background-color: #000;
+  border: 1px solid #000;
+  color: #fff;
+}
+
+.btn-default:hover {
+  background-color: #000;
+  border: 1px solid #000;
+  color: #fff;
+}
+
+.btn-basic:hover {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+}
+
+.btn-danger:hover {
+  background-color: #fff;
+  border: 1px solid #dc3545;
+  color: #dc3545;
+}
+
+.line-clamp-2 {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.carousel {
+  margin-bottom: 30px !important;
+}
+
+.carousel-control-prev {
+  left: -60px !important;
+  width: 50px;
+}
+
+.carousel-control-next {
+  right: -60px !important;
+  width: 50px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(100%);
+}
+
+.carousel-indicators {
+  bottom: -45px !important;
+  margin-bottom: 0 !important;
+}
+
+.carousel-indicators button {
+  background-color: #000 !important;
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+  border: none !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.breadcrumb-link:hover {
+  font-weight: 500;
+  text-decoration: underline !important;
+  text-decoration-thickness: 2px;
+  color: #000;
+}
+
+.breadcrumb-link {
+  transition:
+    color 0.15s ease-in-out,
+    text-decoration 0.15s ease-in-out;
+}
+
+@media (hover: hover) {
+  .btn-basic:hover {
+    background-color: #fff;
+
+    transform: translateY(-2px);
+    transition: all 0.2s ease;
+  }
+}
+
+.btn-basic:active {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #000;
+  transform: scale(0.96);
+  transition: transform 0.5s ease;
+}
+
+.btn-basic:active,
+.btn-basic:focus,
+.btn-basic:active:focus {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 1px solid #000 !important;
+  transform: scale(0.96) !important;
+  transition: transform 0.5s ease !important;
+}
